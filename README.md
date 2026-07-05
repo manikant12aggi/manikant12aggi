@@ -1,4 +1,17 @@
+💫 Hi 👋, I'm Manikant Awasthi
+🚀 AI Engineer | DevOps Engineer | Kafka Administrator | Tech Enthusiast from India
 
+📧 Email: manikantawasthi48@gmail.com
+💬 Feel free to reach out for collaborations, projects, internships, or any tech-related discussions.
+
+🔭 Currently Working On: Building an AI Personal Assistant
+🌱 Currently Learning: Artificial Intelligence, Machine Learning, DevOps Tools, Cloud Computing, and Advanced Kafka Administration
+📫 Contact Me: manikantawasthi48@gmail.com
+😄 Pronouns: He/Him
+⚡ Fun Fact: I love technology, and technology loves me back!
+💡 About Me
+
+I am a passionate and dedicated technology enthusiast with a strong interest in Artificial Intelligence, DevOps, Cloud Computing, and Distributed Systems. I enjoy building innovative solutions, exploring emerging technologies, and continuously expanding my technical expertise through hands-on projects and real-world applications.
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mani_kant_11) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/manikant-awasthi-2a943b399) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manikantawasthi84@gmail.com) 
 
