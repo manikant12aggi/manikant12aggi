@@ -184,6 +184,7 @@ A reusable, component-driven template designed to help developers spin up premiu
 Designed with reusability in mind — clean component boundaries and Tailwind-driven theming make this adaptable to different personal brands.
 
 </details>
+
 <details>
 <summary><b>📚 Study Planner — Smart Schedule Generator for Students</b></summary>
 <br/>
@@ -202,13 +203,14 @@ A smart scheduling tool that generates optimized study plans for students, balan
 Built to solve a real, personal problem — time management as a student — using full-stack fundamentals with a production mindset.
 
 </details>
+<hr>
 
 <br/>
-<hr>
-<div align="center">
-   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+<!-- Snake Game Repo View -->
 
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ---
 
